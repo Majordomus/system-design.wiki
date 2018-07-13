@@ -1,6 +1,6 @@
 [[Design Principles|designprinciples]]
 
-[Character Creation]
+[[Character Creation|charcreation]]
 
-[Task Resolution]
+[[Task Resolution|taskres]]
 
