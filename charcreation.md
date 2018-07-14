@@ -7,7 +7,7 @@
 
 3) Meaningful choices - a balance between a limited number of preset classes on the one hand, and total freedom on the other.
 
-4) Clear and concise information - no long lists of mostly similar skills/feats/attibutes that takes hours of leafing through in order to make an optimized character. Ideally, all the information needed to make a character should be present on the character sheet itself.
+4) Clear and concise information - no long lists of mostly similar skills/feats/attibutes that takes hours of leafing through in order to make an optimized character. Ideally, all the information needed to make a character should be present on the character [[sheet|sheet]] itself.
 
 5) Consistency between character background and character mechanics. The background should directly give rise to attributes, or at the very least be logically consistent. No illiterate characters with law degrees...
 
