@@ -1,5 +1,5 @@
 ## Traits
-There are four Traits, each corresponding to a suit of cards.
+A character's abilities are based on one of four Traits. As with [[States|state]], each Trait corresponds to a suit of cards.
 
 * Muscle (Spades): punching, lifting, breaking things
 * Brains (Clubs): organizing, knowing stuff
