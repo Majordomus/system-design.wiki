@@ -1,4 +1,5 @@
-**Throughline** (Overarching design principle)
+## Overarching Design Principles
+**Throughline**
 
 To re-create the tension and drama of classic mobster movies like Goodfellas and the Godfather, with their sense of mounting tension from initial conflict to climactic resolution. Players should feel uncertain about other characters' loyalties, participate in the power struggles within and between mafia families, and tread the fine line between cooperation and rivalry. The stories should typically be about the rise (and fall?) of an up-and-coming mobster.
 
